@@ -33,7 +33,7 @@ export interface UpcomingEvent {
   links: EventLink[]
 }
 
-// Last reviewed: 2026-11-16. Source of truth: dashboards/events.md on the VPS.
+// Last reviewed: 2026-12-04. Source of truth: dashboards/events.md on the VPS.
 // Only public events with official links. No rumors, no internal deadlines.
 export const upcomingEvents: UpcomingEvent[] = [
   // Major events (watchlist)
@@ -45,9 +45,10 @@ export const upcomingEvents: UpcomingEvent[] = [
     start: '2027-03-24',
     end: '2027-03-25',
     featured: true,
-    description: 'Tenth edition of ETHDenver. Venue and registration details coming soon.',
+    description: 'Tenth edition of ETHDenver, moved from February to late March. Venue, tickets, BUIDLathon, speaker and volunteer applications are not published yet. Only ethdenver.com and @ethereumdenver are official.',
     links: [
       { label: 'Official site', url: 'https://ethdenver.com', primary: true },
+      { label: 'Updates on X', url: 'https://x.com/ethereumdenver' },
     ],
   },
   {
@@ -59,28 +60,36 @@ export const upcomingEvents: UpcomingEvent[] = [
     end: '2027-04-15',
     featured: true,
     deadline: '2027-01-31',
-    deadlineLabel: 'Full Pass 590 EUR until Jan 31, then 750 EUR',
+    deadlineLabel: 'Wave 2 Full Pass 590 EUR until Jan 31. Wave 3 750 EUR from Feb 1. Wave 4 990 EUR from Mar 30',
     applicationsOpen: true,
-    description: 'Tenth edition of the Ethereum Community Conference. Speaker applications are open. Topics include decentralization, tokenization, privacy, regulation, infrastructure, responsible AI and institutional adoption.',
+    description: 'Tenth edition of the Ethereum Community Conference. Speaker applications open since Oct 20, no deadline published (3,000+ applications a year, so apply early). Topics: decentralization, tokenization, privacy, regulation, infrastructure, responsible AI, institutional adoption. Free student and volunteer passes expected to open in early 2027. ETHGlobal Cannes hackathon runs Apr 14-16 alongside.',
     links: [
       { label: 'Apply to speak', url: 'https://ethcc.io/forms/speakers', primary: true },
       { label: 'Tickets', url: 'https://ethcc.io/tickets' },
       { label: 'Volunteer / student access', url: 'https://ethcc.io/tickets#community' },
+      { label: 'Sponsor', url: 'https://ethcc.io/forms/sponsors' },
       { label: 'Official site', url: 'https://ethcc.io' },
     ],
   },
   {
     name: 'ETHCluj 2027',
     kind: 'Conference',
-    location: 'Cluj-Napoca, Romania',
-    dateLabel: 'May 2027 (exact dates TBA)',
-    start: '2027-05-01',
-    end: '2027-05-31',
-    monthOnly: true,
+    location: 'Cluj Arena, Cluj-Napoca, Romania',
+    dateLabel: 'May 12-13, 2027',
+    start: '2027-05-12',
+    end: '2027-05-13',
     featured: true,
-    description: 'Third edition of "Ethereum for Everyone". Dates, CFP and tickets not announced yet.',
+    deadline: '2027-02-28',
+    deadlineLabel: 'Early bird tickets until Feb 28',
+    applicationsOpen: true,
+    description: 'Third edition of "Ethereum for Everyone". Speaker, volunteer, student and partner applications are open, no deadline published. Tracks: security and post-quantum, privacy, AI and Ethereum, usability, DeFi, culture, roadmap and infra.',
     links: [
-      { label: 'Official site', url: 'https://ethcluj.org', primary: true },
+      { label: 'Apply to speak', url: 'https://forms.gle/cf66in7bbmPxu6dB9', primary: true },
+      { label: 'Tickets', url: 'https://luma.com/ETHCluj-2027' },
+      { label: 'Volunteer', url: 'https://forms.gle/edV7QfMtzZKdE1VH6' },
+      { label: 'Student', url: 'https://forms.gle/iFSkpo5saw3NG2WP7' },
+      { label: 'Partner', url: 'https://forms.gle/J8XnHaVWg2mcnNEFA' },
+      { label: 'Official site', url: 'https://www.ethcluj.org' },
     ],
   },
   {
@@ -91,9 +100,10 @@ export const upcomingEvents: UpcomingEvent[] = [
     start: '2027-05-28',
     end: '2027-05-30',
     featured: true,
-    description: 'Three days fully focused on the hackathon and builders, exploring Ethereum and AI. Subscribe to get notified when applications open.',
+    description: 'Three days fully focused on the hackathon and builders, exploring Ethereum and AI. No speaker track announced for 2027. Hacker applications and tickets not open yet; subscribe to the newsletter. Road to ETHPrague meetups run in the meantime.',
     links: [
       { label: 'Newsletter', url: 'https://ethprague.com', primary: true },
+      { label: 'Road to ETHPrague', url: 'https://luma.com/ethprague' },
     ],
   },
   {
@@ -104,9 +114,10 @@ export const upcomingEvents: UpcomingEvent[] = [
     start: '2027-10-12',
     end: '2027-10-14',
     featured: true,
-    description: 'The Ethereum Foundation developer conference comes to Lisbon. Tickets, CFP and scholarships not announced yet. Join the waitlist.',
+    description: 'The Ethereum Foundation developer conference comes to Lisbon. Waitlist only: no ticket prices, speaker CFP, scholarships or volunteer applications yet. For Devcon 8 tickets opened May 20, volunteers June 1 and speaker applications in July-August, so expect a similar calendar. ETHGlobal Lisbon runs Oct 13-15.',
     links: [
       { label: 'Join waitlist', url: 'https://devcon.org/lisbon/', primary: true },
+      { label: 'Side events (community)', url: 'https://luma.com/devcon' },
       { label: 'Official site', url: 'https://devcon.org' },
     ],
   },
@@ -282,6 +293,143 @@ export const upcomingEvents: UpcomingEvent[] = [
     ],
   },
 
+  {
+    name: 'Consensus Hong Kong 2027',
+    kind: 'Conference',
+    location: 'Hong Kong',
+    dateLabel: 'Feb 1-3, 2027',
+    start: '2027-02-01',
+    end: '2027-02-03',
+    description: 'CoinDesk Consensus Asia edition. Tickets on sale.',
+    links: [
+      { label: 'Official site', url: 'https://consensus.coindesk.com', primary: true },
+    ],
+  },
+  {
+    name: 'Digital Asset Summit NYC',
+    kind: 'Conference',
+    location: 'Javits Center North, New York, USA',
+    dateLabel: 'Mar 30 - Apr 1, 2027',
+    start: '2027-03-30',
+    end: '2027-04-01',
+    description: 'Blockworks institutional digital assets conference.',
+    links: [
+      { label: 'Official site', url: 'https://blockworks.com/events', primary: true },
+    ],
+  },
+  {
+    name: 'ETHGlobal Cannes',
+    kind: 'Hackathon',
+    location: 'Cannes, France',
+    dateLabel: 'Apr 14-16, 2027',
+    start: '2027-04-14',
+    end: '2027-04-16',
+    description: 'ETHGlobal hackathon during EthCC week. Dates as announced by ETHGlobal; applications not open yet.',
+    links: [
+      { label: 'ETHGlobal events', url: 'https://ethglobal.com/events', primary: true },
+    ],
+  },
+  {
+    name: 'TOKEN2049 Dubai',
+    kind: 'Conference',
+    location: 'Dubai, UAE',
+    dateLabel: 'Apr 21-22, 2027',
+    start: '2027-04-21',
+    end: '2027-04-22',
+    description: 'TOKEN2049 Dubai edition, postponed from 2026.',
+    links: [
+      { label: 'Official site', url: 'https://token2049.com/dubai', primary: true },
+    ],
+  },
+  {
+    name: 'Consensus Miami 2027',
+    kind: 'Conference',
+    location: 'Miami Beach Convention Center, USA',
+    dateLabel: 'May 4-6, 2027',
+    start: '2027-05-04',
+    end: '2027-05-06',
+    applicationsOpen: true,
+    description: 'CoinDesk Consensus. Speaker applications are open; deadline not shown on the official page (third-party listings say Mar 19).',
+    links: [
+      { label: 'Apply to speak', url: 'https://consensus.coindesk.com/speaker-application/', primary: true },
+      { label: 'Official site', url: 'https://consensus.coindesk.com' },
+    ],
+  },
+  {
+    name: 'ETHConf 2027',
+    kind: 'Conference',
+    location: 'Javits Center, New York, USA',
+    dateLabel: 'Jun 14-16, 2027',
+    start: '2027-06-14',
+    end: '2027-06-16',
+    applicationsOpen: true,
+    description: 'ETHGlobal conference on Ethereum and institutional finance. Early bird passes on sale (organizer says dates may still change). ETHGlobal New York hackathon the same week.',
+    links: [
+      { label: 'Tickets', url: 'https://luma.com/ethconf2027', primary: true },
+      { label: 'Official site', url: 'https://ethconf.com' },
+    ],
+  },
+  {
+    name: 'Web3Experts Brazil',
+    kind: 'Conference',
+    location: 'Sao Paulo, Brazil',
+    dateLabel: 'Jul 2-4, 2027',
+    start: '2027-07-02',
+    end: '2027-07-04',
+    description: 'Second edition of Web3Experts.',
+    links: [
+      { label: 'Official site', url: 'https://www.web3experts.com.br/', primary: true },
+    ],
+  },
+  {
+    name: 'Bitcoin 2027',
+    kind: 'Conference',
+    location: 'Nashville, USA',
+    dateLabel: 'Jul 15-17, 2027',
+    start: '2027-07-15',
+    end: '2027-07-17',
+    description: 'Bitcoin Magazine annual conference.',
+    links: [
+      { label: 'Official site', url: 'https://www.b.tc/conference', primary: true },
+    ],
+  },
+  {
+    name: 'ETHGlobal Tokyo',
+    kind: 'Hackathon',
+    location: 'Tokyo, Japan',
+    dateLabel: 'Aug 23-25, 2027',
+    start: '2027-08-23',
+    end: '2027-08-25',
+    description: 'ETHGlobal hackathon. Dates as announced by ETHGlobal; applications not open yet.',
+    links: [
+      { label: 'ETHGlobal events', url: 'https://ethglobal.com/events', primary: true },
+    ],
+  },
+  {
+    name: 'Solana Breakpoint 2027',
+    kind: 'Conference',
+    location: 'Pier 48, San Francisco, USA',
+    dateLabel: 'Sep 8-10, 2027',
+    start: '2027-09-08',
+    end: '2027-09-10',
+    description: 'Solana Foundation annual conference.',
+    links: [
+      { label: 'Official site', url: 'https://solana.com/breakpoint', primary: true },
+    ],
+  },
+  {
+    name: 'ETHGlobal Lisbon',
+    kind: 'Hackathon',
+    location: 'Lisbon, Portugal',
+    dateLabel: 'Oct 13-15, 2027',
+    start: '2027-10-13',
+    end: '2027-10-15',
+    description: 'ETHGlobal hackathon during Devcon week. Dates as announced by ETHGlobal; applications not open yet.',
+    links: [
+      { label: 'ETHGlobal events', url: 'https://ethglobal.com/events', primary: true },
+    ],
+  },
+
   // Rolling, no fixed date
   {
     name: 'Arbitrum Mentorship Program, Cohort 2',
@@ -306,3 +454,4 @@ export const upcomingEvents: UpcomingEvent[] = [
     ],
   },
 ]
+
