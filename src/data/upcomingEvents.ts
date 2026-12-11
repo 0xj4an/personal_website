@@ -33,22 +33,27 @@ export interface UpcomingEvent {
   links: EventLink[]
 }
 
-// Last reviewed: 2026-12-04. Source of truth: dashboards/events.md on the VPS.
+// Last reviewed: 2026-12-11. Source of truth: dashboards/events.md on the VPS.
 // Only public events with official links. No rumors, no internal deadlines.
 export const upcomingEvents: UpcomingEvent[] = [
   // Major events (watchlist)
   {
     name: 'ETHDenver 10',
     kind: 'Conference',
-    location: 'Denver, USA',
+    location: 'Colorado Convention Center, Denver, USA',
     dateLabel: 'Mar 24-25, 2027',
     start: '2027-03-24',
     end: '2027-03-25',
     featured: true,
-    description: 'Tenth edition of ETHDenver, moved from February to late March. Venue, tickets, BUIDLathon, speaker and volunteer applications are not published yet. Only ethdenver.com and @ethereumdenver are official.',
+    applicationsOpen: true,
+    description: 'Tenth edition, part of Rendezvous week (Mar 22-26 across downtown Denver). The hackathon is now brAInstorm (Mar 24-25): build with AI, with a separate onchain Ethereum track; applications open in December. Tickets go live in December. Community speaking opens soon: join the speaker list. Also: World Computer Congress Mar 23-24 (delegates only) and trAInstation AI courses. Free for SporkDAO members. Side event calendar opens Feb 1.',
     links: [
-      { label: 'Official site', url: 'https://ethdenver.com', primary: true },
-      { label: 'Updates on X', url: 'https://x.com/ethereumdenver' },
+      { label: 'Speaker list', url: 'https://ethdenver.com/#speak', primary: true },
+      { label: 'brAInstorm waitlist', url: 'https://ethdenver.com/#join-hackathon' },
+      { label: 'Ticket updates', url: 'https://ethdenver.com/#get-tickets' },
+      { label: 'Rendezvous week', url: 'https://rendezvousweek.com' },
+      { label: 'Sponsor', url: 'https://ethdenver.com/#sponsor' },
+      { label: 'Official site', url: 'https://ethdenver.com' },
     ],
   },
   {
@@ -62,7 +67,7 @@ export const upcomingEvents: UpcomingEvent[] = [
     deadline: '2027-01-31',
     deadlineLabel: 'Wave 2 Full Pass 590 EUR until Jan 31. Wave 3 750 EUR from Feb 1. Wave 4 990 EUR from Mar 30',
     applicationsOpen: true,
-    description: 'Tenth edition of the Ethereum Community Conference. Speaker applications open since Oct 20, no deadline published (3,000+ applications a year, so apply early). Topics: decentralization, tokenization, privacy, regulation, infrastructure, responsible AI, institutional adoption. Free student and volunteer passes expected to open in early 2027. ETHGlobal Cannes hackathon runs Apr 14-16 alongside.',
+    description: 'Tenth edition of the Ethereum Community Conference. Speaker applications open since Oct 20, no deadline published (3,000+ applications a year, so apply early). Topics: decentralization, tokenization, privacy, regulation, infrastructure, responsible AI, institutional adoption. Free passes open in early 2027: 400 student passes (random draw, proof of enrollment) and 100 volunteer passes (onsite shifts, first come first served). Day passes only from Feb 1. ETHGlobal Cannes hackathon runs Apr 14-16 alongside.',
     links: [
       { label: 'Apply to speak', url: 'https://ethcc.io/forms/speakers', primary: true },
       { label: 'Tickets', url: 'https://ethcc.io/tickets' },
@@ -454,4 +459,5 @@ export const upcomingEvents: UpcomingEvent[] = [
     ],
   },
 ]
+
 
